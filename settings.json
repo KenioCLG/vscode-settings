@@ -49,11 +49,11 @@
             // Seleção
             "editor.selectionBackground": "#404040",
             "editor.selectionForeground": "#ffffff",
-            "editor.inactiveSelectionBackground": "#2a2a2a",
-            "editor.wordHighlightBackground": "#333333",
+            "editor.inactiveSelectionBackground": "#2a2a2aaa",
+            "editor.wordHighlightBackground": "#33333366",
             "editor.findMatchBackground": "#ffffff",
             "editor.findMatchForeground": "#000000",
-            "editor.findMatchHighlightBackground": "#555555",
+            "editor.findMatchHighlightBackground": "#55555566",
 
             // Sidebar
             "sideBar.background": "#000000",
